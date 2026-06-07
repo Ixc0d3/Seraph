@@ -1,0 +1,11 @@
+# Python bytecode / carpetas de caché
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de entorno virtual (por si acaso usas venv o poetry)
+.venv/
+venv/
+env/
+ENV/
