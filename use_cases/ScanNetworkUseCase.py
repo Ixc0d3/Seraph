@@ -348,10 +348,3 @@ class NetworkScanner:
             progress_callback("Escaneo completado exitosamente.", 100)
 
         return results
-
-
-# # Ejemplos de uso:
-# if __name__ == "__main__":
-#     scanner = NetworkScanner()
-#     print(f"IP Activa: {scanner.active_ip}")
-#     print(f"Máscara de Red: {scanner.mask}")
